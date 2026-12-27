@@ -1,15 +1,15 @@
 # AICT-Lab-portfolio-2026-CYS-2
 AICT Lab Portfolio – 2026 CYS
 
-About Me
+#About Me
 
-My name is Esha Khalid. I am a Cyber Security student at UET Lahore.
+My name is "Esha Khalid". I am a "Cyber Security student" at UET Lahore.
 
 About This Portfolio
 
 This repository contains my Applications of ICT lab tasks and practical work completed during the semester.
 
-Lab Work
+**Lab Work**
 
 MS Word
 
